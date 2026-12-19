@@ -103,22 +103,4 @@ public class Converter
 		return last;
 	}
 	
-	public static void main(String[] args)
-	{
-	    Converter s = new Converter();
-	    try 
-	    {
-	    	System.out.println(s.scaleConversion(100, "EUR", "ABC"));
-	    }
-	    catch(UnknownCurrencyException e) 
-	    {
-	    	System.out.println("Oops: " + e.getMessage());
-	    }
-	}
-	
-	
-	
-	
-	
-	
 }
